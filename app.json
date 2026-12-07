@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "PhotoProof AI",
+    "slug": "snack-a92591f1-adef-4f8d-9476-a7572208c73b",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.dukazai2026om.snacka92591f1adef4f8d9476a7572208c73b",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fe83ddb1-e70c-4e44-a1a8-b61cc368fe0b"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Povolit pristup ke kamere"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Povolit pristup k poloze"
+        }
+      ],
+      "expo-sharing"
+    ],
+    "newArchEnabled": false
+  }
+}
